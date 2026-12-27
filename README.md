@@ -92,7 +92,7 @@ B.Tech CSE (Data Science)
 |:---|:---|
 | 🟠 **LeetCode** | **Knight** · Peak rating **1988** · **750+** solved |
 | 🥇 **Oracle Academy × Aditya University** | **4th** of **1,500+** · Four-day SQL competition |
-| 🟢 **HackerRank** | **18** stars |
+| 🟢 **HackerRank** | **20** stars |
 | 🔵 **CodeChef** | **2** stars |
 
 </div>
