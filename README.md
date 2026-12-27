@@ -123,38 +123,7 @@ mohan@dev:~$ status
 
 ---
 
-## 💼 `mohan@dev:~$ cat experience.log`
-
-### `Software Development Intern — Technical Hub`
-
-```text
-● Built CI/CD pipelines with GitHub Actions and AWS CodePipeline
-● Containerized applications using Docker
-● Deployed on AWS EC2 & S3, monitored with CloudWatch
-● Automated dev workflows using Python and Bash
-```
-
----
-
 <div align="center">
-
-## `mohan@dev:~$ ./build-future.sh`
-
-```text
-[████████████████████████████████████████] 100%
-
-✓ Backend Engineering (FastAPI · Flask · PostgreSQL · Redis)
-✓ Cloud Infrastructure (AWS EC2 · S3 · Lambda · SNS)
-✓ DevOps & Automation (Docker · GitHub Actions · CI/CD)
-✓ Competitive Programming (Knight · 1988 · 750+)
-✓ System Design (Clean Architecture · RBAC · JWT)
-
-BUILD SUCCESSFUL
-
-mohan@dev:~$ _
-```
-
-<br>
 
 **Building Scalable Systems · One Commit at a Time ☁**
 
